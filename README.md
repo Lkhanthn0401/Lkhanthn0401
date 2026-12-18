@@ -8,11 +8,15 @@ I apply mechanical engineering fundamentals, from fluid mechanics and pressure s
 
 ---
 
-### 🛢️ Featured project
+### 🛢️ Featured projects
 
-**[Well Kick Detection](https://github.com/Lkhanthn0401/Well-Kick-Detection)**
+**[Well Kick Detection](https://github.com/Lkhanthn0401/Well-Kick-Detection)** · Python, machine learning
 Models the fluid mechanics and pressure balance of a drilling well to simulate a kick, then trains a machine learning model to catch it from surface sensors only.
 On 65 unseen test kicks, the model raised the alarm in a median of **33 seconds**, compared with **~6.5 minutes** for a standard 1 m³ pit-gain alarm, with the same false-alarm rate.
+
+**[Mud Pump Simulation](https://github.com/Lkhanthn0401/Mud-Pump-Simulation)** · MATLAB
+Models a triplex drilling mud pump from crank-slider kinematics to discharge pressure, then detects **valve wear** from the pressure signal alone.
+A worn valve adds a pulse at 1× pump speed. A health index built from it flags a **5% valve leak** that only drops mean pressure by **~3%**.
 
 ---
 
@@ -62,9 +66,9 @@ Student and academic exchanges in **4 countries**:
 
 ### 🛠️ Skills
 
-**Mechanical & Design:** CAD modelling (AutoCAD, Fusion 360, Revit) · BIM · System modelling and simulation (MATLAB / Simulink)
-**Drilling:** Drilling engineering · Well control · Kick detection and warning signs
-**Data & Programming:** Python (NumPy, pandas, Matplotlib, scikit-learn) · Machine learning · Data analytics
+**Mechanical & Design:** CAD modelling (AutoCAD, Fusion 360, Revit) · BIM · System modelling and simulation (MATLAB / Simulink) · Machine dynamics
+**Drilling:** Drilling engineering · Well control · Kick detection and warning signs · Mud pump condition monitoring
+**Data & Programming:** Python (NumPy, pandas, Matplotlib, scikit-learn) · MATLAB · Machine learning · Signal processing (FFT) · Data analytics
 
 ### 🧰 Tools
 
