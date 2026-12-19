@@ -8,15 +8,29 @@ I apply mechanical engineering fundamentals, from fluid mechanics and pressure s
 
 ---
 
-### 🛢️ Featured projects
+### 🛢️ Well engineering projects
 
-**[Well Kick Detection](https://github.com/Lkhanthn0401/Well-Kick-Detection)** · Python, machine learning
-Models the fluid mechanics and pressure balance of a drilling well to simulate a kick, then trains a machine learning model to catch it from surface sensors only.
-On 65 unseen test kicks, the model raised the alarm in a median of **33 seconds**, compared with **~6.5 minutes** for a standard 1 m³ pit-gain alarm, with the same false-alarm rate.
+| Project | What it does | Tools |
+|---|---|---|
+| **[Well Kick Detection](https://github.com/Lkhanthn0401/Well-Kick-Detection)** | ML model that catches a kick from surface sensors in a median **33 s**, vs **~6.5 min** for a standard pit-gain alarm | Python · scikit-learn |
+| **[Drilling Hydraulics & ECD Optimizer](https://github.com/Lkhanthn0401/Drilling-Hydraulics-ECD-Optimizer)** | Finds the highest safe flow rate and best nozzles in a 0.5 ppg deepwater window; shows the **ECD limits the flow, not the pumps** | Python · Streamlit |
+| **[Torque & Drag Simulator](https://github.com/Lkhanthn0401/Torque-Drag-Simulator)** | Minimum-curvature well path, soft-string hookload and torque, broomstick chart and buckling checks for a 60° well | Python · Streamlit |
+| **[Casing Design Calculator](https://github.com/Lkhanthn0401/Casing-Design-Calculator)** | API 5C3 burst/collapse/triaxial design of a 4-string HPHT well (matches API tables within 1%), plus a 3D coupling for FEA | Python · CadQuery |
 
-**[Mud Pump Simulation](https://github.com/Lkhanthn0401/Mud-Pump-Simulation)** · MATLAB
-Models a triplex drilling mud pump from crank-slider kinematics to discharge pressure, then detects **valve wear** from the pressure signal alone.
-A worn valve adds a pulse at 1× pump speed. A health index built from it flags a **5% valve leak** that only drops mean pressure by **~3%**.
+### ⚙️ Mechanical & CAD projects
+
+| Project | What it does | Tools |
+|---|---|---|
+| **[Mud Pump Simulation](https://github.com/Lkhanthn0401/Mud-Pump-Simulation)** | Triplex mud pump model; a pressure-spectrum health index flags a **5% valve leak** that drops mean pressure only ~3% | MATLAB |
+| **[Centralizer CAD Generator](https://github.com/Lkhanthn0401/Centralizer-CAD-Generator)** | Parametric spiral centralizer checked against API standoff, 360° coverage and DFM rules, exported as STEP for Fusion | Python · CadQuery |
+
+### 🦺 Safety & data projects
+
+| Project | What it does | Tools |
+|---|---|---|
+| **[IOGP Fatal Incident Analysis](https://github.com/Lkhanthn0401/IOGP-Fatal-Incident-Analysis)** | Text analytics of all 40 IOGP 2025 fatal incidents; **75% of corrective actions are administrative** and none eliminate the hazard. *MathWorks MATLAB & Simulink Challenge entry* | MATLAB · Text Analytics |
+
+Every project includes **physics or data validation tests** and documents its limitations.
 
 ---
 
@@ -25,6 +39,7 @@ A worn valve adds a pulse at 1× pump speed. A health index built from it flags 
 **Engineering**
 - **Finalist**, UHI Innovation Challenge 2026: national level, hosted at Monash University Malaysia
 - **Finalist**, BIM Next Gen Challenge: national level, hosted at Universiti Teknologi PETRONAS
+- **Participant**, MathWorks MATLAB & Simulink Challenge (Project 260): AI analysis of oil & gas fatal incident reports
 - **Currently competing**, Derrick 2027: designing an oil rig
 - **Currently competing**, Camfil Competition: organised by the ASHRAE Student Branch, Universiti Malaya
 
@@ -49,7 +64,7 @@ A worn valve adds a pulse at 1× pump speed. A health index built from it flags 
 
 - **President**, UTP Nova Basketball Club
 - **Vice President**, UTP Sangeet
-- **Project Director**, Immersion Global: led an academic exchange to **IIT Madras, India**, studying how they develop and improve engineering projects
+- **Project Director**, Immersion Global: led an academic exchange to **IIT Madras, India**
 - **Project Director**, Photography Workshop
 - **Supervisor**, UTP Hoopmania
 - **Secretary**, Industrial visit to the **Mercedes-Benz CKD assembly plant, Pekan**
@@ -66,10 +81,10 @@ Student and academic exchanges in **4 countries**:
 
 ### 🛠️ Skills
 
-**Mechanical & Design:** CAD modelling (AutoCAD, Fusion 360, Revit) · BIM · System modelling and simulation (MATLAB / Simulink) · Machine dynamics
-**Drilling:** Drilling engineering · Well control · Kick detection and warning signs · Mud pump condition monitoring
-**Data & Programming:** Python (NumPy, pandas, Matplotlib, scikit-learn) · MATLAB · Machine learning · Signal processing (FFT) · Data analytics
+**Drilling & well engineering:** Well control · Kick detection · Drilling hydraulics & ECD · Torque & drag · Casing design (API 5C3)
+**Mechanical & design:** CAD (AutoCAD, Fusion 360, Revit) · Parametric CAD (CadQuery) · BIM · Machine dynamics · System modelling (MATLAB / Simulink)
+**Data & programming:** Python (NumPy, pandas, scikit-learn, Streamlit, pytest) · MATLAB (Text Analytics) · Machine learning · Signal processing (FFT) · Data analytics
 
 ### 🧰 Tools
 
-AutoCAD · Fusion 360 · Revit · MATLAB · Simulink · Python · Google Colab · VS Code · Git & GitHub
+AutoCAD · Fusion 360 · Revit · MATLAB · Simulink · Python · Streamlit · CadQuery · Google Colab · VS Code · Git & GitHub
