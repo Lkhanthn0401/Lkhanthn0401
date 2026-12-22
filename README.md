@@ -53,11 +53,12 @@ Every project includes **physics or data validation tests** and documents its li
 ### 🏆 Competitions
 
 **Engineering**
-- **Abstract submitted**, SLB Digital Forum 2027 (Copenhagen): physics-based drilling digital twin
+- **Abstract submitted**, SLB Digital Forum 2027 (Copenhagen): Physics-based Drilling Digital Twin
 - **Participant**, MathWorks MATLAB & Simulink Challenge, Project 252: fluid flow simulation using physics-informed neural networks
 - **Participant**, MathWorks MATLAB & Simulink Challenge, Project 260: AI analysis of oil & gas fatal incident reports
 - **Finalist**, UHI Innovation Challenge 2026: national level, hosted at Monash University Malaysia
 - **Finalist**, BIM Next Gen Challenge: national level, hosted at Universiti Teknologi PETRONAS
+- **Finalist**, NeuraViz AI Challenge 26-27
 - **Currently competing**, Derrick 2027: designing an oil rig
 - **Currently competing**, Camfil Competition: organised by the ASHRAE Student Branch, Universiti Malaya
 
