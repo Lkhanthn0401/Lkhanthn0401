@@ -103,17 +103,20 @@ Every project includes **physics or data validation tests** and documents its li
 - **Project Director**, Immersion Global: led an academic exchange to **IIT Madras, India**
 - **Project Director**, Photography Workshop
 - **Vice President**, UTP Sangeeth
+- **Supervisor**, UTP Hoopmania
+- **Supervisor**, Deepavali Night 2026 
+- **Secretary**, Industrial visit to the **Mercedes-Benz CKD Assembly Plant, Pekan**
+- **Secretary**, Stars of Nusantara
+- **Secretary**, Design CTRL: Mastering Adobe Design
 - **Head of Logistics**, Lantera Inspirasi DTE 2025
 - **Head of Logistics**, Northern Region Interschool Debate Championship 2025
 - **Head of Media**, Tech Venture Workshop
-- **Secretary**, Industrial visit to the **Mercedes-Benz CKD assembly plant, Pekan**
-- **Secretary**, Stars of Nusantara
-- **Secretary**, Design CTRL: Mastering Adobe Design
+- **Head of Media**, Mission Orbit
 - **Game Master**, 3x3 Basketball, Foundation Sports 2025 · Sports Game Master, May–Jan 2025
 - **Facilitator**, Mission Eclipse
-- **Supervisor**, UTP Hoopmania
 - **Head of Logistics**, Turbomachinery Training · Vietnam Cultural Exchange Programme · Basketball Referee Course 2024
 - **Participant**, National Talent Transformation Dialogue (NATAD) 2025
+- **Participant**, National Space Camp 2025
 - **Member**, Chess Club
 
 ### 🌏 International exposure
