@@ -1,35 +1,50 @@
 ## Hi, I'm Lakshmi Khanthn 👋
 
-**Mechanical Engineering student** at **Universiti Teknologi PETRONAS (UTP)**. I apply mechanical engineering fundamentals from fluid mechanics and pressure systems to CAD design and system modelling, to **drilling and well control**, and use **Python and machine learning** to make operations safer and more efficient.
+**Mechanical Engineering student** at **Universiti Teknologi PETRONAS (UTP)**. I apply mechanical engineering fundamentals, from fluid mechanics and pressure systems to CAD design and system modelling, to **drilling, well control and well integrity**. I use **Python, MATLAB and machine learning** to make operations safer and more efficient.
 
 🎯 Seeking a **field engineering or mechanical engineering internship** from **September 2027**
-📍 Based in Kota Bharu, Kelantan · **Open to placements anywhere in Malaysia**, including offshore and field locations
+📍 Based in Seri Iskandar, Perak · **Open to placements anywhere in Malaysia**, including offshore and field locations
 
 ---
 
-### 🛢 Well engineering projects
+### 🛢 Drilling & well engineering
 
 | Project | What it does | Tools |
 |---|---|---|
-| **[Drilling Digital Twin](https://github.com/Lkhanthn0401/Drilling-Digital-Twin)** | Compares live rig data with the well plan's physics to catch cuttings beds and washouts. On 180 simulated test wells it caught **100%**, with a median **4.3 h** warning and **zero false alarms**, vs 0.6 h for conventional alarms. *Abstract submitted to SLB Digital Forum 2027* | Python · Streamlit |
-| **[Mini-DrillPlan](https://github.com/Lkhanthn0401/Mini-DrillPlan)** | Integrated well-planning app: one well plan drives trajectory, hydraulics & ECD, torque & drag and casing checks, with **11 pass/fail limits**. Shows ECD must be judged at TVD, not MD | Python · Streamlit |
-| **[Well Kick Detection](https://github.com/Lkhanthn0401/Well-Kick-Detection)** | ML model that catches a kick from surface sensors in a median **33 s**, vs **~6.5 min** for a standard pit-gain alarm | Python · scikit-learn |
-| **[Drilling Hydraulics & ECD Optimizer](https://github.com/Lkhanthn0401/Drilling-Hydraulics-ECD-Optimizer)** | Finds the highest safe flow rate and best nozzles in a 0.5 ppg deepwater window; shows the **ECD limits the flow, not the pumps** | Python · Streamlit |
+| **[Drilling Digital Twin](https://github.com/Lkhanthn0401/Drilling-Digital-Twin)** | Compares live rig data with the well plan's physics to catch cuttings beds and washouts. Caught **100%** of 180 simulated test wells with a median **4.3 h** warning and **zero false alarms**, against 0.6 h for conventional alarms. *Abstract submitted to SLB Digital Forum 2027* | Python · Streamlit |
+| **[Mini-DrillPlan](https://github.com/Lkhanthn0401/Mini-DrillPlan)** | Integrated well-planning app: one well plan drives the trajectory, hydraulics & ECD, torque & drag and casing checks, with **11 pass/fail limits**. Shows that ECD must be judged at TVD, not MD | Python · Streamlit |
+| **[Well Kick Detection](https://github.com/Lkhanthn0401/Well-Kick-Detection)** | ML model that catches a kick from surface sensors in a median **33 s**, against **~6.5 min** for a standard pit-gain alarm | Python · scikit-learn |
+| **[Drilling Hydraulics & ECD Optimizer](https://github.com/Lkhanthn0401/Drilling-Hydraulics-ECD-Optimizer)** | Finds the highest safe flow rate and best nozzles in a 0.5 ppg deepwater window, and shows that **ECD limits the flow, not the pumps** | Python · Streamlit |
 | **[Torque & Drag Simulator](https://github.com/Lkhanthn0401/Torque-Drag-Simulator)** | Minimum-curvature well path, soft-string hookload and torque, broomstick chart and buckling checks for a 60° well | Python · Streamlit |
-| **[Casing Design Calculator](https://github.com/Lkhanthn0401/Casing-Design-Calculator)** | API 5C3 burst/collapse/triaxial design of a 4-string HPHT well (matches API tables within 1%), plus a 3D coupling for FEA | Python · CadQuery |
+| **[Casing Design Calculator](https://github.com/Lkhanthn0401/Casing-Design-Calculator)** | API 5C3 burst / collapse / triaxial design of a 4-string HPHT well, matching API tables within 1%, plus a 3D coupling model for FEA | Python · CadQuery |
 
-### ⚙ Mechanical & CAD projects
-
-| Project | What it does | Tools |
-|---|---|---|
-| **[Mud Pump Simulation](https://github.com/Lkhanthn0401/Mud-Pump-Simulation)** | Triplex mud pump model; a pressure-spectrum health index flags a **5% valve leak** that drops mean pressure only ~3% | MATLAB |
-| **[Centralizer CAD Generator](https://github.com/Lkhanthn0401/Centralizer-CAD-Generator)** | Parametric spiral centralizer checked against API standoff, 360° coverage and DFM rules, exported as STEP for Fusion | Python · CadQuery |
-
-### 🦺 Safety & data projects
+### 🧱 Well integrity & decommissioning
 
 | Project | What it does | Tools |
 |---|---|---|
-| **[IOGP Fatal Incident Analysis](https://github.com/Lkhanthn0401/IOGP-Fatal-Incident-Analysis)** | Text analytics of all 40 IOGP 2025 fatal incidents; **75% of corrective actions are administrative** and none eliminate the hazard. *MathWorks MATLAB & Simulink Challenge entry* | MATLAB · Text Analytics |
+| **[SCP Well Integrity Analyzer](https://github.com/Lkhanthn0401/scp-well-integrity-analyzer)** | Diagnoses sustained casing pressure from bleed-down / build-up tests: thermal vs tubing leak vs gas migration through cement. **99.7%** correct on 300 unseen wells. Checks API RP 90 MAWOP and exports a PDF integrity report | Python · Streamlit · ReportLab |
+| **[P&A Barrier Envelope Generator](https://github.com/Lkhanthn0401/auto-pa-barrier-cad)** | Designs permanent plug & abandonment barriers following NORSOK D-010 principles: rock-to-rock checks, remedial squeeze / PWC, slurry volumes, a **DXF CAD schematic** and a PDF programme. Includes a CCS (CO₂ storage) well case | Python · ezdxf · Streamlit |
+
+### 🚀 Simulation, AI & aerospace
+
+| Project | What it does | Tools |
+|---|---|---|
+| **[PINN Fluid Flow](https://github.com/Lkhanthn0401/PINN-Fluid-Flow)** | Physics-informed neural networks solving the Navier–Stokes equations: channel, lid-driven cavity (validated against Ghia 1982) and a periodic cylinder array. Adaptive loss weighting cut the error by a third, and the inverse problem **learned an unknown viscosity** from 200 noisy measurements. *MathWorks Challenge Project 252* | MATLAB Deep Learning Toolbox |
+| **[Rocket Engine Designer](https://github.com/Lkhanthn0401/Rocket-Engine-Designer)** | Regeneratively cooled 100 kN LOX/methane engine: equilibrium combustion (CEA method), Rao bell nozzle, Bartz cooling analysis and channel optimisation, with a STEP CAD export. Shows that **cooling, not performance, limits chamber pressure** | Python · Cantera · CadQuery |
+| **[Exoplanet Transit Hunter](https://github.com/Lkhanthn0401/Exoplanet-Transit-Hunter)** | Planet-finding pipeline for NASA Kepler / TESS light curves: detrending, Box Least Squares search, transit fitting and Kepler-style vetting against eclipsing binaries, with an interactive space-themed app | Python · Astropy · Streamlit |
+
+### ⚙ Mechanical & CAD
+
+| Project | What it does | Tools |
+|---|---|---|
+| **[Mud Pump Simulation](https://github.com/Lkhanthn0401/Mud-Pump-Simulation)** | Triplex mud pump model; a pressure-spectrum health index flags a **5% valve leak** that drops mean pressure by only ~3% | MATLAB |
+| **[Centralizer CAD Generator](https://github.com/Lkhanthn0401/Centralizer-CAD-Generator)** | Parametric spiral centralizer checked against API standoff, 360° coverage and DFM rules, exported as STEP for Fusion 360 | Python · CadQuery |
+
+### 🦺 Safety & data
+
+| Project | What it does | Tools |
+|---|---|---|
+| **[IOGP Fatal Incident Analysis](https://github.com/Lkhanthn0401/IOGP-Fatal-Incident-Analysis)** | Text analytics of all 40 IOGP 2025 fatal incidents. Found that **75% of corrective actions are administrative** and none eliminate the hazard. *MathWorks MATLAB & Simulink Challenge entry* | MATLAB · Text Analytics |
 
 Every project includes **physics or data validation tests** and documents its limitations.
 
@@ -39,38 +54,70 @@ Every project includes **physics or data validation tests** and documents its li
 
 **Engineering**
 - **Abstract submitted**, SLB Digital Forum 2027 (Copenhagen): physics-based drilling digital twin
+- **Participant**, MathWorks MATLAB & Simulink Challenge, Project 252: fluid flow simulation using physics-informed neural networks
+- **Participant**, MathWorks MATLAB & Simulink Challenge, Project 260: AI analysis of oil & gas fatal incident reports
 - **Finalist**, UHI Innovation Challenge 2026: national level, hosted at Monash University Malaysia
 - **Finalist**, BIM Next Gen Challenge: national level, hosted at Universiti Teknologi PETRONAS
-- **Participant**, MathWorks MATLAB & Simulink Challenge (Project 260): AI analysis of oil & gas fatal incident reports
 - **Currently competing**, Derrick 2027: designing an oil rig
 - **Currently competing**, Camfil Competition: organised by the ASHRAE Student Branch, Universiti Malaya
 
-**Basketball**
+**Sports**
 - 🏆 **Champion**, Perak Non-Chinese Basketball Open: YB Cikgu Din Cup 3.0 (2026)
-- **Team Captain & Top Scorer**, Perak Tengah district team, SUPER 2025
-- **2nd place**, UTP Hoopmania 2025 (representing UTP)
+- 🥇 **Gold medal**, 3x3 Basketball, Foundation Sports 2024
+- **Team Captain & Top Scorer**, Perak Tengah district team, SUKAN PERAK (SUPER) 2025
+- **Runner-up**, UTP 5x5 Hoopmania (May 2025)
+- **Runner-up**, Non-Chinese Basketball Tournament, Kinta (Jan 2025)
+- **Runner-up**, UTPSS 5x5 Basketball Tournament
+- **Runner-up**, UTP 3x3 Hoopbreakers 2024
+- **Runner-up**, Cosmic-Strike Bowling Competition 2025
 - **3rd runner-up, Team Captain**, Perak Non-Chinese Basketball Open: YB Cikgu Din Cup 2.0 (2025)
+- **Representative**, UTP team, Gopeng Amateur Basketball Tournament
 
 ---
 
 ### 📜 Certifications
+
+**Drilling & well operations**
 - **IWCF** Well Control
-- Drilling Engineering
-- MATLAB & Simulink
-- Kaggle: Python
-- Kaggle: Intro to Machine Learning
+- Directional Drilling
+- Drilling Engineering Crash Course
+- Well Operations Crew Resource Management
+
+**Engineering software & data**
+- MathWorks: MATLAB Onramp · Simulink Onramp
+- Autodesk: Fusion for CAD in 90 Minutes
+- Kaggle (10 courses): Python · Intro to Programming · Intro to Machine Learning · Intermediate Machine Learning · Intro to Deep Learning · Pandas · Data Cleaning · Data Visualization · Advanced SQL · Geospatial Analysis
+- Knovel Training (Elsevier engineering database)
 
 ---
 
 ### 🤝 Leadership
-- **President**, UTP Nova Basketball Club
-- **Vice President**, UTP Sangeet
+
+**UTP Nova Basketball Club**
+- **President** (2026–2027)
+- **Treasurer** (2025–2026)
+- **Captain**, Non-Chinese UTP Basketball Team (from Sept 2025)
+- **Vice-Captain**, Acefos Basketball Team, UTPSS 2024
+
+**Events & programmes**
 - **Project Director**, Immersion Global: led an academic exchange to **IIT Madras, India**
 - **Project Director**, Photography Workshop
-- **Supervisor**, UTP Hoopmania
+- **Vice President**, UTP Sangeet
+- **Head of Logistics**, Lantera Inspirasi DTE 2025
+- **Head of Logistics**, Northern Region Interschool Debate Championship 2025
+- **Head of Media**, Tech Venture Workshop
 - **Secretary**, Industrial visit to the **Mercedes-Benz CKD assembly plant, Pekan**
+- **Secretary**, Stars of Nusantara
+- **Secretary**, Design CTRL: Mastering Adobe Design
+- **Game Master**, 3x3 Basketball, Foundation Sports 2025 · Sports Game Master, May–Jan 2025
+- **Facilitator**, Mission Eclipse
+- **Supervisor**, UTP Hoopmania
+- **Logistics Committee**, Turbomachinery Training · Vietnam Cultural Exchange Programme · Basketball Referee Course 2024
+- **Participant**, National Talent Transformation Dialogue (NATAD) 2025
+- **Member**, UTP Stellar · Chess Club
 
 ### 🌏 International exposure
+
 Student and academic exchanges in **4 countries**:
 - 🇨🇳 Beijing Information Science and Technology University (BISTU), Beijing, China
 - 🇨🇳 Harbin University of Science and Technology (HRBUST), Harbin, China
@@ -80,9 +127,13 @@ Student and academic exchanges in **4 countries**:
 ---
 
 ### 🛠 Skills
-**Drilling & well engineering:** Well planning · Real-time drilling monitoring (digital twin) · Well control · Kick detection · Drilling hydraulics & ECD · Torque & drag · Casing design (API 5C3)
-**Mechanical & design:** CAD (AutoCAD, Fusion 360, Revit) · Parametric CAD (CadQuery) · BIM · Machine dynamics · System modelling (MATLAB / Simulink)
-**Data & programming:** Python (NumPy, pandas, scikit-learn, Streamlit, pytest) · MATLAB (Text Analytics) · Machine learning · Anomaly detection (CUSUM) · Signal processing (FFT) · Data analytics
+
+**Drilling & well engineering:** Well planning · Real-time drilling monitoring (digital twin) · Well control · Kick detection · Drilling hydraulics & ECD · Torque & drag · Directional drilling · Casing design (API 5C3)
+**Well integrity:** Sustained casing pressure diagnostics (API RP 90) · Plug & abandonment barrier design (NORSOK D-010) · Cement evaluation (CBL)
+**Mechanical & design:** CAD (AutoCAD, Fusion 360, Revit) · Parametric CAD (CadQuery) · DXF / STEP automation · BIM · Machine dynamics · System modelling (MATLAB / Simulink)
+**Simulation & AI:** CFD · Physics-informed neural networks · Rocket propulsion & heat transfer · Machine learning & deep learning · Anomaly detection (CUSUM) · Signal processing (FFT) · Geospatial analysis
+**Programming & data:** Python (NumPy, pandas, SciPy, scikit-learn, PyTorch, Streamlit, pytest) · MATLAB (Deep Learning Toolbox, Text Analytics) · SQL · Data cleaning & visualisation
 
 ### 🧰 Tools
-AutoCAD · Fusion 360 · Revit · MATLAB · Simulink · Python · Streamlit · CadQuery · Google Colab · VS Code · Git & GitHub
+
+AutoCAD · Fusion 360 · Revit · MATLAB · Simulink · Python · SQL · Streamlit · CadQuery · Cantera · Google Colab · VS Code · Git & GitHub
