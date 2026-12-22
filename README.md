@@ -3,7 +3,7 @@
 **Mechanical Engineering student** at **Universiti Teknologi PETRONAS (UTP)**. I apply mechanical engineering fundamentals, from fluid mechanics and pressure systems to CAD design and system modelling, to **drilling, well control and well integrity**. I use **Python, MATLAB and machine learning** to make operations safer and more efficient.
 
 🎯 Seeking a **field engineering or mechanical engineering internship** from **September 2027**
-📍 Based in Seri Iskandar, Perak · **Open to placements anywhere in Malaysia**, including offshore and field locations
+📍 Based in Kota Bharu, Kelantan · **Open to placements anywhere in Malaysia**, including offshore and field locations
 
 ---
 
@@ -102,7 +102,7 @@ Every project includes **physics or data validation tests** and documents its li
 **Events & programmes**
 - **Project Director**, Immersion Global: led an academic exchange to **IIT Madras, India**
 - **Project Director**, Photography Workshop
-- **Vice President**, UTP Sangeet
+- **Vice President**, UTP Sangeeth
 - **Head of Logistics**, Lantera Inspirasi DTE 2025
 - **Head of Logistics**, Northern Region Interschool Debate Championship 2025
 - **Head of Media**, Tech Venture Workshop
@@ -112,9 +112,9 @@ Every project includes **physics or data validation tests** and documents its li
 - **Game Master**, 3x3 Basketball, Foundation Sports 2025 · Sports Game Master, May–Jan 2025
 - **Facilitator**, Mission Eclipse
 - **Supervisor**, UTP Hoopmania
-- **Logistics Committee**, Turbomachinery Training · Vietnam Cultural Exchange Programme · Basketball Referee Course 2024
+- **Head of Logistics**, Turbomachinery Training · Vietnam Cultural Exchange Programme · Basketball Referee Course 2024
 - **Participant**, National Talent Transformation Dialogue (NATAD) 2025
-- **Member**, UTP Stellar · Chess Club
+- **Member**, Chess Club
 
 ### 🌏 International exposure
 
