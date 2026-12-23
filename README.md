@@ -2,7 +2,7 @@
 
 **Mechanical Engineering student** at **Universiti Teknologi PETRONAS (UTP)**. I apply mechanical engineering fundamentals from Fluid Mechanics and Pressure Systems to CAD design and System Modelling, to **drilling, well control and well integrity**. I use **Python, MATLAB and Machine Learning** to make operations safer and more efficient.
 
-🎯 Seeking a **Field Engineering or Mechanical Engineering internship** from **September 2027**
+🎯 Seeking a **Field Engineering or Mechanical Engineering internship** from **September 2027 - April 2028**
 📍 Based in Kota Bharu, Kelantan · **Open to placements anywhere in Malaysia**, including offshore and field locations
 
 ---
